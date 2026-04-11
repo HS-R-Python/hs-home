@@ -1,0 +1,113 @@
+---
+// src/pages/research.astro
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Research"
+  description="Research areas and ongoing projects at the HS-Cellular Stress Physiology Lab: bacterial stress biology, RNA chaperones, fatty acid production, enzyme bioprospecting, and oral microbiome research."
+>
+  <div class="page-header">
+    <div class="page-header-inner">
+      <p class="label">Science</p>
+      <h1>Research Areas & Projects</h1>
+    </div>
+  </div>
+
+  <!-- Focus Areas -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Current Focus</p>
+      <h2>Ongoing Research Projects</h2>
+      <div class="divider"></div>
+
+      <!-- Project 1 -->
+      <div class="card">
+        <h3>Bacterial Stress Biology & RNA Chaperones</h3>
+        <p style="color:var(--text-muted);margin-bottom:1rem">
+          Our primary research focuses on bacterial stress adaptation, particularly the role of RNA chaperones (Cold Shock Proteins) in stress tolerance. We aim to uncover how diverse stressors — environmental, antibiotic, and oxidative — impact bacterial survival, with direct implications for antibiotic resistance and virulence.
+        </p>
+        <p style="font-size:0.85rem;font-weight:700;color:var(--deep-teal);margin-bottom:0.5rem">Key Publications:</p>
+        <ul style="padding-left:1.25rem;font-size:0.88rem;color:var(--text-muted);line-height:1.8">
+          <li>Cardoza A, Vira D, Rao A, Singh H. (2025). Altered gene expression of cold shock proteins under antibiotic exposure. <em>The Journal of Antibiotics.</em></li>
+          <li>Cardoza E, Singh H. (2025). Temporal changes in cold-inducible and uncharacterized Csps under heat and oxidative stress. <em>Arch Microbiol</em> 207, 133.</li>
+          <li>Cardoza E, Singh H. (2024). From Stress Tolerance to Virulence: Recognizing the Roles of Csps in Pathogenicity and Food Contamination. <em>Pathogens</em> 13(1), 69.</li>
+          <li>Cardoza E, Singh H. (2022). Involvement of CspC in response to diverse environmental stressors in E. coli. <em>J Applied Microbiology</em> 132(2), 785-801.</li>
+          <li>Cardoza E, Singh H. (2021). C Group-Mediated Antibiotic Stress Mimics the Cold Shock Response. <em>Current Microbiology</em> 78(9), 3372-3380.</li>
+        </ul>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="card">
+        <h3>Fatty Acid Production for Biofuels</h3>
+        <p style="color:var(--text-muted);margin-bottom:1rem">
+          With increasing global demand for alternative energy, we explore microbial production of fatty acids — the building blocks of biofuels. Using <em>E. coli</em> as a model system, we apply molecular techniques to enhance fatty acid yield and sustainability.
+        </p>
+        <p style="font-size:0.85rem;font-weight:700;color:var(--deep-teal);margin-bottom:0.5rem">Key Publications:</p>
+        <ul style="padding-left:1.25rem;font-size:0.88rem;color:var(--text-muted);line-height:1.8">
+          <li>Sawant N, Chandra S, Appukuttan D, Singh H. (2025). In silico analysis of non-conventional gene targets for genetic interventions to enhance fatty acid production: a review. <em>Molecular Biology Reports</em> 52, 182.</li>
+          <li>Sawant N, Singh H, Appukuttan D. (2022). Overview of the Cellular Stress Responses Involved in Fatty Acid Overproduction in E. coli. <em>Molecular Biotechnology</em> 64, 373-387.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Completed Projects -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label">Past Work</p>
+      <h2>Completed Research Projects</h2>
+      <div class="divider"></div>
+
+      <div class="card">
+        <h3>Enzyme Bioprospecting & Engineering</h3>
+        <p style="color:var(--text-muted);margin-bottom:1rem">
+          We explore nature's biodiversity to discover and enhance novel enzymes with industrial applications. Our work improves thermostability, pH tolerance, and catalytic efficiency for food, biofuel, and pharmaceutical sectors.
+        </p>
+        <ul style="padding-left:1.25rem;font-size:0.88rem;color:var(--text-muted);line-height:1.8">
+          <li>Kamble A, Singh R, Singh H. (2024). Structural and Functional Characterization of Obesumbacterium proteus Phytase. <em>Molecular Biotechnology.</em></li>
+          <li>Shetty S, Kamble A, Singh H. (2023). Insights into the Potential Role of Plasmids in the Versatility of the Genus Pantoea. <em>Molecular Biotechnology.</em></li>
+          <li>Kamble A, Singh H. (2022). Finding novel enzymes by in silico bioprospecting approach. In: Value-Addition in Food Products and Processing Through Enzyme Technology. pp. 347-364.</li>
+          <li>Nagar A, Kamble A, Singh H. (2021). Preliminary screening, isolation, and identification of microbial phytase producers from soil. <em>Environ Exp Biol</em> 19, 11–22.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Oral Microbiome & Cancer</h3>
+        <p style="color:var(--text-muted);margin-bottom:1rem">
+          We investigate the role of the oral microbiome in oral cancer, particularly in Indian populations. Using metagenomics, we analyse bacterial signatures in tobacco users and non-users to identify microbial markers linked to carcinogenesis.
+        </p>
+        <ul style="padding-left:1.25rem;font-size:0.88rem;color:var(--text-muted);line-height:1.8">
+          <li>Sawant S, Dugad J, Parikh D, Srinivasan S, Singh H. (2023). Oral microbial signatures of tobacco chewers and oral cancer patients in India. <em>Pathogens</em> 12(1), 78.</li>
+          <li>Sawant S, Dugad J, Parikh D, Srinivasan S, Singh H. (2021). Identification &amp; correlation of bacterial diversity in oral cancer and long-term tobacco chewers. <em>J Medical Microbiology</em> 70, 001417.</li>
+          <li>Sawant S, Dugad J, Parikh D, Singh H. (2021). Absolute quantitation of oral bacteria involved in oral cancer by real-time PCR. <em>Medicine in Microecology.</em></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Comparative Genomics</h3>
+        <p style="color:var(--text-muted);margin-bottom:1rem">
+          Collaborative work examining genomic discrepancies between strains with implications for experimental reproducibility.
+        </p>
+        <ul style="padding-left:1.25rem;font-size:0.88rem;color:var(--text-muted);line-height:1.8">
+          <li>Jeong S, Singh H, Jung JH, Jung KW, Ryu S, Lim S. (2024). Comparative Genomics of Deinococcus radiodurans: Unveiling Genetic Discrepancies Between ATCC 13939K and BAA-816 Strains. <em>Frontiers in Microbiology</em> 15, 1410024.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Future -->
+  <div class="section" style="background:var(--navy)">
+    <div class="container">
+      <div class="info-box" style="margin:0">
+        <h3>Future Research Opportunities</h3>
+        <p style="margin-bottom:1rem">We are actively seeking motivated individuals to join our lab:</p>
+        <ul>
+          <li>Ph.D. candidates interested in stress biology, bioinformatics, or enzyme engineering</li>
+          <li>UG/PG interns for summer or semester projects</li>
+          <li>Collaborative researchers in allied fields</li>
+        </ul>
+        <a href="mailto:Harinder.Singh@nmims.edu?subject=Query&body=Hi,%20I%20have%20a%20query%20regarding..." style="display:inline-block;margin-top:1.25rem;background:var(--gold);color:var(--navy);font-weight:700;padding:0.65rem 1.75rem;font-size:0.85rem;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase">Contact Us →</a>
+      </div>
+    </div>
+  </div>
+</Base>

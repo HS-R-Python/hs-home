@@ -1,0 +1,119 @@
+---
+// src/pages/team.astro
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Team Members"
+  description="Meet the team at HS-Cellular Stress Physiology Lab — current PhD students, graduated PhDs, and UG/PG interns at NMIMS University, Mumbai."
+>
+  <div class="page-header">
+    <div class="page-header-inner">
+      <p class="label">People</p>
+      <h1>Team Members</h1>
+    </div>
+  </div>
+
+  <!-- PI -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Principal Investigator</p>
+      <h2>Dr. Harinder Singh</h2>
+      <div class="divider"></div>
+
+      <div class="card" style="border-left-color:var(--gold);display:flex;gap:2rem;align-items:flex-start;flex-wrap:wrap">
+        <div style="min-width:0;flex:1">
+          <h3 style="margin-top:0;font-size:1.5rem">Dr. Harinder Singh</h3>
+          <p style="color:var(--teal);font-weight:600;margin-bottom:1rem">Principal Investigator & Associate Professor</p>
+          <p style="color:var(--text-muted);margin-bottom:1rem">
+            Sunandan Divatia School of Science<br/>
+            SVKM's NMIMS Deemed to be University<br/>
+            Mumbai – 56, India
+          </p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.25rem">
+            <a href="mailto:Harinder.Singh@nmims.edu" style="background:var(--navy);color:var(--gold-light);padding:0.5rem 1.25rem;font-size:0.82rem;font-weight:700;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase">Email</a>
+            <a href="https://scholar.google.com/citations?user=vu5tFz4AAAAJ&hl=en" target="_blank" rel="noopener" style="background:var(--teal);color:white;padding:0.5rem 1.25rem;font-size:0.82rem;font-weight:700;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase">Google Scholar</a>
+            <a href="https://in.linkedin.com/in/harinder-singh-09086824" target="_blank" rel="noopener" style="background:#0077b5;color:white;padding:0.5rem 1.25rem;font-size:0.82rem;font-weight:700;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Current PhDs -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label">Current</p>
+      <h2>Current Ph.D. Students</h2>
+      <div class="divider"></div>
+      <div class="team-grid">
+        {[
+          { name: "Neha Sawant", role: "Ph.D. Candidate — Fatty Acid Biology" },
+          { name: "Kiran Dhami", role: "Ph.D. Candidate" },
+        ].map(member => (
+          <div class="team-card">
+            <div class="name">{member.name}</div>
+            <div class="role">{member.role}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Graduated PhDs -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Alumni</p>
+      <h2>Graduated Ph.Ds.</h2>
+      <div class="divider"></div>
+      <div class="team-grid">
+        {[
+          { name: "Dr. Evieann Cardoza", role: "PostDoc — Lund University, Sweden" },
+          { name: "Dr. Asmita Kamble", role: "Scientist — Advanced Enzymes, Thane" },
+          { name: "Dr. Shriya Sawant", role: "PostDoc — University of Michigan, Ann Arbor, USA" },
+        ].map(member => (
+          <div class="team-card" style="border-top:3px solid var(--gold)">
+            <div class="name">{member.name}</div>
+            <div class="role">{member.role}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- UG/PG Interns -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label">Training</p>
+      <h2>UG / PG Interns</h2>
+      <div class="divider"></div>
+      <ul class="intern-list">
+        {[
+          { year: "2024–25", names: "Kishan, Kirti, Aval, Manraj" },
+          { year: "2023–24", names: "Advait Rao, Darsh Vira" },
+          { year: "2022–23", names: "Aishwarya Phadke, Juhi Kothary" },
+          { year: "2021–22", names: "Anagha Oke, Isha Haria" },
+          { year: "2020–21", names: "Sudiksha Patil, Ushma Pandia, Samiya Parkar, Nimisha Parashar" },
+          { year: "2019–20", names: "Akshita Nagar, Freyan Vakharia, Rajvi Shah" },
+          { year: "2018–19", names: "Dwisha Jain, Kinjal Jain, Devanshi Shah, Krystelle Dsouza" },
+        ].map(({ year, names }) => (
+          <li class="intern-year">
+            <span class="year-tag">{year}</span>
+            <span style="color:var(--text-muted);font-size:0.92rem">{names}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="section" style="background:var(--navy);color:white">
+    <div class="container" style="text-align:center">
+      <p class="section-label" style="color:var(--gold)">Opportunities</p>
+      <h2 style="color:white;margin-bottom:1rem">Join Our Team</h2>
+      <p style="color:#b0c4ce;max-width:520px;margin:0 auto 2rem">
+        We welcome applications from motivated researchers at all levels — Ph.D. students, postdocs, and interns — with interests in stress biology, bioinformatics, or microbial biotechnology.
+      </p>
+      <a href="mailto:Harinder.Singh@nmims.edu?subject=Query&body=Hi,%20I%20have%20a%20query%20regarding..." class="btn-primary">Get in Touch →</a>
+    </div>
+  </section>
+</Base>

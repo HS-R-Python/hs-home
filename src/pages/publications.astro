@@ -1,0 +1,202 @@
+---
+// src/pages/publications.astro
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="Publications"
+  description="Full list of research publications, books, and PhD theses from the HS-Cellular Stress Physiology Lab, NMIMS University, Mumbai."
+>
+  <div class="page-header">
+    <div class="page-header-inner">
+      <p class="label">Scholarly Output</p>
+      <h1>Publications</h1>
+    </div>
+  </div>
+
+  <!-- Research Articles -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Peer-Reviewed</p>
+      <h2>Research Articles & Reviews</h2>
+      <div class="divider"></div>
+
+      {[
+        {
+          year: "2025",
+          text: "Cardoza A, Vira D, Rao A, Singh H. Altered gene expression of cold shock proteins under antibiotic exposure.",
+          journal: "The Journal of Antibiotics",
+          url: "https://www.nature.com/articles/s41429-025-00849-0"
+        },
+        {
+          year: "2025",
+          text: "Cardoza E, Singh H. Temporal changes in cold-inducible and uncharacterized Csps under heat and oxidative stress signify a role in bacterial stress response and adaptation.",
+          journal: "Arch Microbiol 207, 133",
+          url: "https://doi.org/10.1007/s00203-025-04317-z"
+        },
+        {
+          year: "2025",
+          text: "Sawant N, Chandra S, Appukuttan D, Singh H. In silico analysis of non-conventional gene targets for genetic interventions to enhance fatty acid production: a review.",
+          journal: "Molecular Biology Reports 52, 182",
+          url: "https://link.springer.com/article/10.1007/s11033-025-10308-6"
+        },
+        {
+          year: "2024",
+          text: "Jeong S, Singh H, Jung JH, Jung KW, Ryu S, Lim S. Comparative Genomics of Deinococcus radiodurans: Unveiling Genetic Discrepancies Between ATCC 13939K and BAA-816 Strains.",
+          journal: "Frontiers in Microbiology 15, 1410024",
+          url: "https://pubmed.ncbi.nlm.nih.gov/38962131/"
+        },
+        {
+          year: "2024",
+          text: "Cardoza E, Singh H. From Stress Tolerance to Virulence: Recognizing the Roles of Csps in Pathogenicity and Food Contamination.",
+          journal: "Pathogens 13(1): 69",
+          url: "https://pubmed.ncbi.nlm.nih.gov/38251376/"
+        },
+        {
+          year: "2024",
+          text: "Kamble A, Singh R, Singh H. Structural and Functional Characterization of Obesumbacterium proteus Phytase: A Comprehensive In-Silico Study.",
+          journal: "Molecular Biotechnology",
+          url: "https://pubmed.ncbi.nlm.nih.gov/38393631/"
+        },
+        {
+          year: "2023",
+          text: "Sawant S, Dugad J, Parikh D, Srinivasan S, Singh H. Oral microbial signatures of tobacco chewers and oral cancer patients in India.",
+          journal: "Pathogens 12(1), 78",
+          url: "https://pubmed.ncbi.nlm.nih.gov/36678424/"
+        },
+        {
+          year: "2023",
+          text: "Shetty S, Kamble A, Singh H. Insights into the Potential Role of Plasmids in the Versatility of the Genus Pantoea.",
+          journal: "Molecular Biotechnology",
+          url: "https://pubmed.ncbi.nlm.nih.gov/38007817/"
+        },
+        {
+          year: "2022",
+          text: "Cardoza E, Singh H. Involvement of CspC in response to diverse environmental stressors in Escherichia coli.",
+          journal: "Journal of Applied Microbiology 132(2), 785-801",
+          url: "https://pubmed.ncbi.nlm.nih.gov/34260797/"
+        },
+        {
+          year: "2022",
+          text: "Phanse SK, Sawant S, Singh H, Chandra S. Physico-Chemical and Antimicrobial Efficacy of Encapsulated Dhavana Oil.",
+          journal: "Molecules 27(22), 7679",
+          url: "https://pubmed.ncbi.nlm.nih.gov/36431780/"
+        },
+        {
+          year: "2022",
+          text: "Sawant N, Singh H, Appukuttan D. Overview of the Cellular Stress Responses Involved in Fatty Acid Overproduction in E. coli.",
+          journal: "Molecular Biotechnology 64(4), 373-387",
+          url: "https://pubmed.ncbi.nlm.nih.gov/34796451/"
+        },
+        {
+          year: "2021",
+          text: "Nagar A, Kamble A, Singh H. Preliminary screening, isolation and identification of microbial phytase producers from soil.",
+          journal: "Environmental and Experimental Biology 19, 11-22",
+          url: "https://eeb.lu.lv/EEB/202103/EEB_XIX_Nagar.pdf"
+        },
+        {
+          year: "2021",
+          text: "Sawant S, Dugad J, Parikh D, Singh H. Absolute quantitation of oral bacteria involved in oral cancer by real-time PCR.",
+          journal: "Medicine in Microecology 7, 100034",
+          url: "https://www.sciencedirect.com/science/article/pii/S2590097821000021"
+        },
+        {
+          year: "2021",
+          text: "Cardoza E, Singh H. C group-mediated antibiotic stress mimics the cold shock response.",
+          journal: "Current Microbiology 78(9), 3372-3380",
+          url: "https://pubmed.ncbi.nlm.nih.gov/34283283/"
+        },
+        {
+          year: "2021",
+          text: "Sawant S, Dugad J, Parikh D, Srinivasan S, Singh H. Identification & correlation of bacterial diversity in oral cancer and long-term tobacco chewers.",
+          journal: "Journal of Medical Microbiology 70, 1417",
+          url: "https://pubmed.ncbi.nlm.nih.gov/34553683/"
+        },
+        {
+          year: "2020",
+          text: "Kamble A, Singh H. Different Methods of Soil DNA Extraction.",
+          journal: "Bio-101. e3521",
+          url: "https://bio-protocol.org/exchange/protocoldetail?id=3521&type=1"
+        },
+      ].map(pub => (
+        <div class="pub-entry">
+          <div class="pub-bullet"></div>
+          <div class="pub-text">
+            <span class="pub-year">{pub.year}</span>
+            {pub.text} <em>{pub.journal}.</em>
+            {pub.url && <> <a href={pub.url} target="_blank" rel="noopener">[PubMed/Link]</a></>}
+          </div>
+        </div>
+      ))}
+
+      <p style="margin-top:2rem">
+        <a href="https://scholar.google.com/citations?user=vu5tFz4AAAAJ&hl=en" target="_blank" rel="noopener" class="btn-primary">View Full List on Google Scholar →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Books -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label">Books & Chapters</p>
+      <h2>Books / Book Chapters</h2>
+      <div class="divider"></div>
+
+      <div class="pub-entry">
+        <div class="pub-bullet"></div>
+        <div class="pub-text">
+          <span class="pub-year">2025</span>
+          Singh H. <em>Python Basics – A Beginner's Guide.</em> (Self-publishing).
+          <a href="https://hs-r-python.github.io/Basic_Python/" target="_blank" rel="noopener">[Online Book]</a>
+        </div>
+      </div>
+
+      <div class="pub-entry">
+        <div class="pub-bullet"></div>
+        <div class="pub-text">
+          <span class="pub-year">2022</span>
+          Kamble A, Singh H. Finding novel enzymes by in silico bioprospecting approach.
+          In: <em>Value-Addition in Food Products and Processing Through Enzyme Technology.</em> Vol. 1, pp. 347-364.
+          <a href="https://www.sciencedirect.com/science/article/abs/pii/B9780323899291000287" target="_blank" rel="noopener">[ScienceDirect]</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PhD Theses -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Graduate Research</p>
+      <h2>Ph.D. Theses</h2>
+      <div class="divider"></div>
+
+      {[
+        {
+          year: "2025",
+          author: "Cardoza E",
+          title: "Role of RNA Chaperones in Bacterial Stress Tolerance",
+          url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vu5tFz4AAAAJ&sortby=pubdate&citation_for_view=vu5tFz4AAAAJ:kUhpeDhEZMUC"
+        },
+        {
+          year: "2024",
+          author: "Kamble A",
+          title: "Towards Phytase Thermostability: Bioprospecting and Modulation",
+          url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vu5tFz4AAAAJ&sortby=pubdate&citation_for_view=vu5tFz4AAAAJ:Vno172sVVMwC"
+        },
+        {
+          year: "2023",
+          author: "Sawant S",
+          title: "Oral microbiota and its correlation with Oral Cancer",
+          url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=vu5tFz4AAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=vu5tFz4AAAAJ:U0iAMwwPxtsC"
+        },
+      ].map(thesis => (
+        <div class="pub-entry">
+          <div class="pub-bullet"></div>
+          <div class="pub-text">
+            <span class="pub-year">{thesis.year}</span>
+            {thesis.author}, Singh H. (Supervisor). <a href={thesis.url} target="_blank" rel="noopener"><em>{thesis.title}</em></a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>

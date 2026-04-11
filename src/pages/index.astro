@@ -1,50 +1,143 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+// src/pages/index.astro
+import Base from '../layouts/Base.astro';
 ---
+<Base
+  title="Home"
+  description="Welcome to the HS-Cellular Stress Physiology Lab at Sunandan Divatia School of Science, NMIMS University, Mumbai. We study microbial stress responses, RNA chaperones, and antibiotic resistance."
+>
+  <!-- News Strip -->
+  <div class="news-strip">
+    <span class="label">News</span>
+    <span>🔬 We are actively looking for motivated interns and Ph.D. candidates — <a href="mailto:Harinder.Singh@nmims.edu" style="color:var(--navy);font-weight:700">Contact us today!</a></span>
+  </div>
 
-<!doctype html>
-<html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
-		</main>
-		<Footer />
-	</body>
-</html>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-label">HS-CSPL @ Sunandan Divatia School of Science · NMIMS University</p>
+      <h1>Cellular Stress<br/><em>Physiology Lab</em></h1>
+      <p class="hero-sub">
+        Unravelling the intricate mechanisms behind microbial stress responses — bridging fundamental microbial physiology with applied biotechnology.
+      </p>
+      <div class="hero-meta">
+        <div><strong>Focus</strong><br/>Bacterial Stress Biology · RNA Chaperones · Antibiotic Resistance</div>
+        <div><strong>Location</strong><br/>Mumbai, India</div>
+        <div><strong>PI</strong><br/>Dr. Harinder Singh</div>
+      </div>
+      <a href="/research" class="btn-primary">Explore Our Research →</a>
+    </div>
+  </section>
+
+  <!-- Research Focus -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">What we do</p>
+      <h2>Research Focus</h2>
+      <div class="divider"></div>
+      <p style="max-width:700px;color:var(--text-muted);margin-bottom:2rem">
+        At the HS-Cellular Stress Physiology Lab, our research focuses on unraveling the intricate mechanisms behind microbial stress responses. We study how microorganisms adapt to diverse environmental and antibiotic stress conditions, with a special emphasis on regulators, cold shock proteins, virulence, and pathogenicity.
+      </p>
+
+      <div class="research-grid">
+        <div class="research-pill">
+          <div class="pillar-title">Stress Biology</div>
+          <p>Bacterial stress responses, RNA chaperones, cold shock proteins, and their roles in survival.</p>
+        </div>
+        <div class="research-pill">
+          <div class="pillar-title">Antibiotic Resistance</div>
+          <p>How stress proteins mediate resistance mechanisms and virulence in pathogens.</p>
+        </div>
+        <div class="research-pill">
+          <div class="pillar-title">Enzyme Biotechnology</div>
+          <p>Engineering bacterial enzymes for enhanced stability and industrial applications.</p>
+        </div>
+        <div class="research-pill">
+          <div class="pillar-title">Biofuels</div>
+          <p>Microbial production of fatty acids as sustainable energy building blocks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approaches -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label">Methodology</p>
+      <h2>Research Approaches & Techniques</h2>
+      <div class="divider"></div>
+      <p style="margin-bottom:1.5rem;color:var(--text-muted)">
+        We employ a multidisciplinary approach integrating classical and cutting-edge techniques:
+      </p>
+      <div class="technique-grid">
+        <div class="technique-tag">Microbiology</div>
+        <div class="technique-tag">Molecular Cloning</div>
+        <div class="technique-tag">Gene Knockout/OE</div>
+        <div class="technique-tag">Enzyme Assays</div>
+        <div class="technique-tag">Protein Purification</div>
+        <div class="technique-tag">Transcriptomics</div>
+        <div class="technique-tag">Genomics</div>
+        <div class="technique-tag">Proteomics</div>
+        <div class="technique-tag">Real-time PCR</div>
+        <div class="technique-tag">Bioinformatics</div>
+        <div class="technique-tag">Metagenomics</div>
+        <div class="technique-tag">In silico Analysis</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About SDSOS -->
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Institution</p>
+      <h2>Sunandan Divatia School of Science</h2>
+      <div class="divider"></div>
+      <p style="color:var(--text-muted);margin-bottom:1.25rem">
+        SVKM's NMIMS Deemed to be University launched the Sunandan Divatia School of Science in 2007, offering students a distinctive, industry-focused academic experience. Over 17+ years, it has become a premier institution known for multidisciplinary UG, PG, and Ph.D. programs in Biological/Biomedical Sciences, Chemistry, and Physiotherapy.
+      </p>
+      <p style="color:var(--text-muted);margin-bottom:2rem">
+        The school provides a vibrant academic environment emphasising human values, ethics, innovative thinking, and responsible citizenship.
+      </p>
+      <a href="https://science.nmims.edu/about-sos/" target="_blank" rel="noopener" class="btn-primary">Learn More About SDSOS →</a>
+    </div>
+  </section>
+
+  <!-- Infrastructure -->
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label">Facilities</p>
+      <h2>Research Infrastructure</h2>
+      <div class="divider"></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem">
+        <div class="card">
+          <h3>Molecular Biology Workstations</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted)">Cloning, gene editing, and bacterial culture facilities.</p>
+        </div>
+        <div class="card">
+          <h3>Real-Time PCR Systems</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted)">Quantitative gene expression studies and diagnostics.</p>
+        </div>
+        <div class="card">
+          <h3>Protein Purification</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted)">FPLC systems and spectrophotometers for enzyme characterisation.</p>
+        </div>
+        <div class="card">
+          <h3>Bioinformatics Tools</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted)">Data analysis, structural modelling, and visualisation software.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="background:var(--navy);color:white">
+    <div class="container" style="text-align:center">
+      <p class="section-label" style="color:var(--gold)">Join Us</p>
+      <h2 style="color:white;margin-bottom:1rem">Interested in Joining the Lab?</h2>
+      <p style="color:#b0c4ce;max-width:550px;margin:0 auto 2rem">
+        We are actively recruiting motivated interns and Ph.D. candidates to work on exciting projects at the frontier of microbial stress biology.
+      </p>
+      <a href="mailto:Harinder.Singh@nmims.edu?subject=Query&body=Hi,%20I%20have%20a%20query%20regarding..." class="btn-primary">Contact Dr. Singh →</a>
+    </div>
+  </section>
+</Base>

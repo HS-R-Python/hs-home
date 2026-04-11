@@ -1,0 +1,73 @@
+---
+// src/layouts/Base.astro
+const { title = "HS-CSPL @ SDSOS", description = "Cellular Stress Physiology Lab, Sunandan Divatia School of Science, SVKM's NMIMS University, Mumbai" } = Astro.props;
+const currentPath = Astro.url.pathname;
+
+const navLinks = [
+  { href: "/", label: "Home" },
+  { href: "/research", label: "Research" },
+  { href: "/publications", label: "Publications" },
+  { href: "/team", label: "Team" },
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title} | HS-CSPL @ SDSOS</title>
+  <meta name="description" content={description} />
+  <!-- SEO -->
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href={Astro.url.href} />
+  <!-- Fonts loaded via CSS @import in global.css -->
+  <link rel="stylesheet" href="/src/styles/global.css" />
+</head>
+<body>
+  <nav class="site-nav">
+    <a class="nav-brand" href="/">HS-CSPL @ SDSOS</a>
+    <ul class="nav-links">
+      {navLinks.map(link => (
+        <li>
+          <a
+            href={link.href}
+            class={currentPath === link.href || (link.href !== "/" && currentPath.startsWith(link.href)) ? "active" : ""}
+          >{link.label}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+
+  <slot />
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Lab</h4>
+        <strong style="color:#b0c4ce;display:block;margin-bottom:0.5rem;font-family:var(--font-display)">HS-Cellular Stress Physiology Lab</strong>
+        <span style="color:#6a8090">Sunandan Divatia School of Science<br/>SVKM's NMIMS Deemed University<br/>Mumbai – 56, India</span>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        {navLinks.map(link => (
+          <a href={link.href}>{link.label}</a>
+        ))}
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="mailto:Harinder.Singh@nmims.edu">Harinder.Singh@nmims.edu</a>
+        <a href="https://scholar.google.com/citations?user=vu5tFz4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://in.linkedin.com/in/harinder-singh-09086824" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://science.nmims.edu/" target="_blank" rel="noopener">SDSOS, NMIMS</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="brand">HS-CSPL @ SDSOS</span>
+      <span>© {new Date().getFullYear()} Dr. Harinder Singh · All rights reserved</span>
+    </div>
+  </footer>
+</body>
+</html>
