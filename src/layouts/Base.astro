@@ -1,5 +1,6 @@
 ---
 // src/layouts/Base.astro
+import '../styles/global.css';
 const { title = "HS-CSPL @ SDSOS", description = "Cellular Stress Physiology Lab, Sunandan Divatia School of Science, SVKM's NMIMS University, Mumbai" } = Astro.props;
 const currentPath = Astro.url.pathname;
 
@@ -23,8 +24,10 @@ const navLinks = [
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
   <link rel="canonical" href={Astro.url.href} />
-  <!-- Fonts loaded via CSS @import in global.css -->
-  <link rel="stylesheet" href="/src/styles/global.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 </head>
 <body>
   <nav class="site-nav">
